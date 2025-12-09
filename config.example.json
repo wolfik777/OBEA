@@ -1,0 +1,15 @@
+{
+  "token": "YOUR_VK_GROUP_TOKEN",
+  "group_id": 0,
+  "admin_ids": [],
+  "database": "bot.db",
+  "daily_bonus": {
+    "min": 1000,
+    "max": 10000
+  },
+  "duel": {
+    "min_bet": 100,
+    "max_bet": 1000000
+  }
+}
+
